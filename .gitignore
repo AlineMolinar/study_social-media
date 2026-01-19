@@ -1,0 +1,14 @@
+*.code-workspace
+*.o
+*.gcno
+*.gcda
+*.gcov
+*.exe
+
+coverage/
+
+json/*
+!json/.gitkeep
+
+build/*
+!build/.gitkeep
