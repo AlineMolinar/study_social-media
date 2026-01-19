@@ -1,0 +1,34 @@
+Rede Social de Estudos 
+
+USER STORIES
+
+- Como estudante quero publicar tarefas/resumos/dúvidas
+1)Apresentar título e descrição
+2)Apresentar autor
+3)Permitir visualização por parte do autor/grupo pertencente
+
+- Como estudante quero participar de grupos de estudo de forma colaborativa com meus colegas
+1)Exibir nome e disciplina
+2)Exibir membros do grupo de estudo
+3)Exibir tarefas do grupo de estudo
+
+- Como estudante quero adicionar comentários em outras postagens
+1)Exibir conteúdo do comentário
+2)Exibir autor do comentário
+3)Associar comentário à tarefa
+
+- Como estudante quero editar tarefas
+1)Alterar o status da tarefa
+2)Remover a tarefa quando finalizada
+3)Alterar conteúdo da tarefa
+
+- Como estudante quero procurar/filtrar por tarefas específicas
+1)Permitir filtragem por status
+2)Alterar visualização com base em critério
+3)Permitir filtragem por grupo
+
+- Como estudante quero receber notificações caso minha dúvida/tarefa for respondida, entre em um grupo, receba um comentário ou like na postagem.
+1)Exibir causa da notificação
+2)Retirar notificações vistas
+3)Exibir conteúdo breve da notificação
+
